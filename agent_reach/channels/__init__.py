@@ -20,12 +20,14 @@ from .linkedin import LinkedInChannel
 from .xiaoyuzhou import XiaoyuzhouChannel
 from .v2ex import V2EXChannel
 from .xueqiu import XueqiuChannel
+from .tiktok import TikTokChannel
 
 
 ALL_CHANNELS: List[Channel] = [
     GitHubChannel(),
     TwitterChannel(),
     YouTubeChannel(),
+    TikTokChannel(),
     RedditChannel(),
     BilibiliChannel(),
     XiaoHongShuChannel(),
